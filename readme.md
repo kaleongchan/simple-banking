@@ -58,5 +58,4 @@ Runs all unit tests and e2e tests via [Vitest](https://vitest.dev).
   distributed safety.
 - Scalability: split LedgerEntry into dedicated repository with aggregate balance
   queries.
-- In-memory repository is single-threaded; production would require
-  synchronization or a database with appropriate isolation levels.
+- Real database is to be used in place of the in-memory repository.

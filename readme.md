@@ -12,7 +12,7 @@ src/
                    and CSV parsers to process account loads and batch transfers
   infra/           Adapters — CSV parsers (csv-parse/fs) and in-memory repository
                    implementations (swap for SQL/API adapters in production)
-  common/errors/   Shared error types (AccountNotFoundError, InsufficientFundsError)
+  common/errors/   Shared error types
 tests/
   unit/            Mirrors src/ structure — domain models, service, repositories
   e2e/             Black-box CLI tests spawning the full entry point
